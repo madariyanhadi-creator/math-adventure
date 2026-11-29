@@ -26,7 +26,7 @@ class Assets {
     final girl = avatar == 'girl';
     final name = switch (e) {
       Expr.idle => girl ? 'girl_idle' : 'boy_happy',
-      Expr.thinking => girl ? 'girl_idle' : 'boy_thinking',
+      Expr.thinking => girl ? 'girl_idle' : 'boy_surprised',
       Expr.happy => girl ? 'girl_celebrate' : 'boy_celebrate',
       Expr.encourage => girl ? 'girl_encourage' : 'boy_encourage',
       Expr.surprised => girl ? 'girl_surprised' : 'boy_surprised',
