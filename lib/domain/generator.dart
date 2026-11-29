@@ -139,12 +139,13 @@ class QuestionGenerator {
           final answer = mode == 'after' ? n + 1 : n - 1;
           final opts = numberOptions(r, answer, p['options'] ?? 3, 1, 10);
           final word = mode == 'after' ? 'sesudah' : 'sebelum';
+          final vars = {'n': '$n', 'mode': word};
           return q(
-            text: instruction({'n': '$n', 'mode': word}),
+            text: instruction(vars),
             visual: SequenceVisual(mode == 'after' ? [n, null] : [null, n]),
             options: _numberOpts(opts),
             answer: OptionAnswer('o${opts.indexOf(answer)}'),
-            h: hint(HintKind.showNeighbors),
+            h: hint(HintKind.showNeighbors, vars),
           );
         }
       case 'order_numbers':
