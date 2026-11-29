@@ -1,0 +1,68 @@
+{
+ "level": 8,
+ "templates": [
+  {
+   "id": "L8_PATTERN",
+   "topic": "patterns",
+   "kind": "pattern_next",
+   "interaction": "choice",
+   "instruction": "Apa yang datang berikutnya?",
+   "hint": "Lihat bagian yang berulang, lalu ulangi lagi.",
+   "params": {
+    "easy": {
+     "unit": 2,
+     "repeats": 2,
+     "options": 3,
+     "mode": "color"
+    },
+    "medium": {
+     "unit": 3,
+     "repeats": 2,
+     "options": 3,
+     "mode": "both"
+    },
+    "advanced": {
+     "unit": 4,
+     "repeats": 2,
+     "options": 4,
+     "mode": "both"
+    }
+   }
+  },
+  {
+   "id": "L8_SIZE",
+   "topic": "patterns",
+   "kind": "size_order",
+   "interaction": "order",
+   "instruction": "Ketuk {shape} dari yang paling kecil.",
+   "hint": "Bandingkan dua bentuk dulu. Mana yang lebih kecil?",
+   "params": {
+    "easy": {
+     "count": 3,
+     "kinds": [
+      "circle",
+      "square",
+      "star"
+     ]
+    },
+    "medium": {
+     "count": 4,
+     "kinds": [
+      "circle",
+      "square",
+      "star"
+     ]
+    },
+    "advanced": {
+     "count": 5,
+     "kinds": [
+      "circle",
+      "square",
+      "star",
+      "triangle"
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "level": 5,
+ "templates": [
+  {
+   "id": "L5_ADD",
+   "topic": "addition",
+   "kind": "add_choice",
+   "interaction": "choice",
+   "instruction": "Ada {a} {obj}, lalu datang {b} lagi. Berapa semuanya?",
+   "hint": "Hitung semua bendanya bersama-sama.",
+   "params": {
+    "easy": {
+     "aMin": 1,
+     "aMax": 3,
+     "bMin": 1,
+     "bMax": 2,
+     "sumMax": 5,
+     "options": 3,
+     "objects": [
+      "apple",
+      "orange",
+      "strawberry"
+     ]
+    },
+    "medium": {
+     "aMin": 1,
+     "aMax": 5,
+     "bMin": 1,
+     "bMax": 4,
+     "sumMax": 10,
+     "options": 3,
+     "symbols": true,
+     "instruction": "Berapa {a} tambah {b}?",
+     "objects": [
+      "apple",
+      "orange",
+      "strawberry"
+     ]
+    },
+    "advanced": {
+     "aMin": 2,
+     "aMax": 6,
+     "bMin": 2,
+     "bMax": 4,
+     "sumMax": 10,
+     "options": 4,
+     "symbols": true,
+     "showObjects": false,
+     "instruction": "Berapa {a} tambah {b}?",
+     "objects": [
+      "apple",
+      "orange",
+      "strawberry",
+      "banana",
+      "grapes"
+     ]
+    }
+   }
+  },
+  {
+   "id": "L5_ADD_GARDEN",
+   "topic": "addition",
+   "kind": "add_choice",
+   "interaction": "choice",
+   "instruction": "Di kebun ada {a} {obj}. Tumbuh {b} lagi. Berapa semuanya?",
+   "hint": "Hitung yang pertama, lalu lanjutkan menghitung yang baru tumbuh.",
+   "params": {
+    "easy": {
+     "aMin": 1,
+     "aMax": 3,
+     "bMin": 1,
+     "bMax": 2,
+     "sumMax": 5,
+     "options": 3,
+     "objects": [
+      "flower",
+      "mushroom"
+     ]
+    },
+    "medium": {
+     "aMin": 2,
+     "aMax": 5,
+     "bMin": 1,
+     "bMax": 4,
+     "sumMax": 10,
+     "options": 3,
+     "symbols": true,
+     "objects": [
+      "flower",
+      "mushroom"
+     ]
+    }
+   }
+  }
+ ]
+}

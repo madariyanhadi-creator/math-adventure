@@ -1,0 +1,91 @@
+{
+ "level": 6,
+ "templates": [
+  {
+   "id": "L6_SUB",
+   "topic": "subtraction",
+   "kind": "sub_choice",
+   "interaction": "choice",
+   "instruction": "Ada {a} {obj}. {b} diambil. Berapa yang tersisa?",
+   "hint": "Hitung benda yang masih terang saja.",
+   "params": {
+    "easy": {
+     "aMin": 2,
+     "aMax": 5,
+     "bMin": 1,
+     "bMax": 2,
+     "options": 3,
+     "objects": [
+      "apple",
+      "orange",
+      "strawberry"
+     ]
+    },
+    "medium": {
+     "aMin": 3,
+     "aMax": 10,
+     "bMin": 1,
+     "bMax": 4,
+     "options": 3,
+     "symbols": true,
+     "instruction": "Berapa {a} kurang {b}?",
+     "objects": [
+      "apple",
+      "orange",
+      "strawberry"
+     ]
+    },
+    "advanced": {
+     "aMin": 4,
+     "aMax": 10,
+     "bMin": 2,
+     "bMax": 6,
+     "options": 4,
+     "symbols": true,
+     "showObjects": false,
+     "instruction": "Berapa {a} kurang {b}?",
+     "objects": [
+      "apple",
+      "orange",
+      "strawberry",
+      "banana",
+      "grapes"
+     ]
+    }
+   }
+  },
+  {
+   "id": "L6_SUB_BEACH",
+   "topic": "subtraction",
+   "kind": "sub_choice",
+   "interaction": "choice",
+   "instruction": "Di pantai ada {a} {obj}. {b} dibawa pulang teman. Sisa berapa?",
+   "hint": "Tutup yang dibawa pulang, lalu hitung sisanya.",
+   "params": {
+    "easy": {
+     "aMin": 3,
+     "aMax": 5,
+     "bMin": 1,
+     "bMax": 2,
+     "options": 3,
+     "objects": [
+      "orange",
+      "banana"
+     ]
+    },
+    "medium": {
+     "aMin": 4,
+     "aMax": 9,
+     "bMin": 2,
+     "bMax": 4,
+     "options": 3,
+     "symbols": true,
+     "objects": [
+      "orange",
+      "banana"
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+[
+ {
+  "id": 1,
+  "world": "Number Garden",
+  "topic": "number_recognition",
+  "goal": "Mengenal angka 1–5",
+  "mission": "Bunga-bunga di taman ingin dihitung. Ayo bantu mengenal angkanya!",
+  "region": "01_number_garden.png",
+  "sticker": "sticker_flower.png",
+  "stickerName": "Bunga"
+ },
+ {
+  "id": 2,
+  "world": "Counting Forest",
+  "topic": "counting",
+  "goal": "Membilang sampai 10",
+  "mission": "Hewan hutan butuh bantuan menghitung buah dan jamur!",
+  "region": "02_counting_forest.png",
+  "sticker": "sticker_tree.png",
+  "stickerName": "Pohon"
+ },
+ {
+  "id": 3,
+  "world": "Number Bridge",
+  "topic": "sequence",
+  "goal": "Urutan bilangan",
+  "mission": "Jembatannya hilang beberapa batu angka. Ayo bantu menyusun angka yang hilang!",
+  "region": "03_number_bridge.png",
+  "sticker": "sticker_butterfly.png",
+  "stickerName": "Kupu-kupu"
+ },
+ {
+  "id": 4,
+  "world": "More or Less Island",
+  "topic": "comparison",
+  "goal": "Lebih banyak, lebih sedikit",
+  "mission": "Di pulau ada banyak keranjang buah. Mana yang lebih banyak, mana yang lebih sedikit?",
+  "region": "04_more_or_less_island.png",
+  "sticker": "sticker_apple.png",
+  "stickerName": "Apel"
+ },
+ {
+  "id": 5,
+  "world": "Addition Village",
+  "topic": "addition",
+  "goal": "Penjumlahan sampai 10",
+  "mission": "Warga desa sedang mengumpulkan buah. Ayo bantu menjumlahkan!",
+  "region": "05_addition_village.png",
+  "sticker": "sticker_cat.png",
+  "stickerName": "Kucing"
+ },
+ {
+  "id": 6,
+  "world": "Subtraction Beach",
+  "topic": "subtraction",
+  "goal": "Pengurangan sampai 10",
+  "mission": "Ada yang pergi bermain ombak. Berapa yang masih tersisa di pantai?",
+  "region": "06_subtraction_beach.png",
+  "sticker": "sticker_sun.png",
+  "stickerName": "Matahari"
+ },
+ {
+  "id": 7,
+  "world": "Shape City",
+  "topic": "shapes",
+  "goal": "Bentuk geometri",
+  "mission": "Kota ini dibangun dari bentuk-bentuk. Ayo temukan bentuknya!",
+  "region": "07_shape_city.png",
+  "sticker": "sticker_car.png",
+  "stickerName": "Mobil"
+ },
+ {
+  "id": 8,
+  "world": "Pattern Mountain",
+  "topic": "patterns",
+  "goal": "Pola dan urutan",
+  "mission": "Bendera di gunung tersusun berpola. Ayo lanjutkan polanya!",
+  "region": "08_pattern_mountain.png",
+  "sticker": "sticker_rainbow.png",
+  "stickerName": "Pelangi"
+ },
+ {
+  "id": 9,
+  "world": "Number Space",
+  "topic": "mixed",
+  "goal": "Campuran semua topik",
+  "mission": "Roket butuh jawaban dari semua petualanganmu untuk terbang!",
+  "region": "09_number_space.png",
+  "sticker": "sticker_rocket.png",
+  "stickerName": "Roket",
+  "mixed": true
+ },
+ {
+  "id": 10,
+  "world": "Magic Castle",
+  "topic": "mixed",
+  "goal": "Tantangan akhir",
+  "mission": "Gerbang istana terbuka untuk penjelajah hebat. Ayo tantangan terakhir!",
+  "region": "10_magic_castle.png",
+  "sticker": "sticker_planet.png",
+  "stickerName": "Planet",
+  "mixed": true
+ }
+]

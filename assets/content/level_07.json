@@ -1,0 +1,84 @@
+{
+ "level": 7,
+ "templates": [
+  {
+   "id": "L7_FIND",
+   "topic": "shapes",
+   "kind": "shape_choice",
+   "interaction": "choice",
+   "instruction": "Mana yang {shape}?",
+   "hint": "Lihat sisi dan sudutnya. {shape} punya bentuk khusus.",
+   "params": {
+    "easy": {
+     "kinds": [
+      "circle",
+      "triangle",
+      "square"
+     ],
+     "options": 3
+    },
+    "medium": {
+     "kinds": [
+      "circle",
+      "triangle",
+      "square",
+      "rectangle"
+     ],
+     "options": 4
+    },
+    "advanced": {
+     "kinds": [
+      "circle",
+      "triangle",
+      "square",
+      "rectangle"
+     ],
+     "options": 4
+    }
+   }
+  },
+  {
+   "id": "L7_TAP",
+   "topic": "shapes",
+   "kind": "shape_tap",
+   "interaction": "tapSelect",
+   "instruction": "Ketuk semua {shape}{color}.",
+   "hint": "Cari {shape}{color}, ketuk satu per satu.",
+   "params": {
+    "easy": {
+     "kinds": [
+      "circle",
+      "triangle",
+      "square"
+     ],
+     "total": 5,
+     "targetMin": 2,
+     "targetMax": 2
+    },
+    "medium": {
+     "kinds": [
+      "circle",
+      "triangle",
+      "square",
+      "rectangle"
+     ],
+     "total": 6,
+     "targetMin": 2,
+     "targetMax": 3
+    },
+    "advanced": {
+     "kinds": [
+      "circle",
+      "triangle",
+      "square",
+      "rectangle"
+     ],
+     "total": 7,
+     "targetMin": 2,
+     "targetMax": 3,
+     "colorMatch": true
+    }
+   }
+  }
+ ]
+}

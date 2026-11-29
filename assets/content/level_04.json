@@ -1,0 +1,61 @@
+{
+ "level": 4,
+ "templates": [
+  {
+   "id": "L4_COMPARE",
+   "topic": "comparison",
+   "kind": "compare_groups",
+   "interaction": "choice",
+   "instruction": "Mana yang {ask}?",
+   "hint": "Jajarkan bendanya berpasangan. Yang tersisa berarti lebih banyak.",
+   "params": {
+    "easy": {
+     "groups": 2,
+     "min": 1,
+     "max": 8,
+     "minDiff": 3,
+     "ask": [
+      "more"
+     ],
+     "objects": [
+      "apple",
+      "orange",
+      "strawberry"
+     ]
+    },
+    "medium": {
+     "groups": 2,
+     "min": 1,
+     "max": 10,
+     "minDiff": 1,
+     "ask": [
+      "more",
+      "less"
+     ],
+     "objects": [
+      "apple",
+      "orange",
+      "strawberry"
+     ]
+    },
+    "advanced": {
+     "groups": 3,
+     "min": 1,
+     "max": 10,
+     "minDiff": 1,
+     "ask": [
+      "more",
+      "less"
+     ],
+     "objects": [
+      "apple",
+      "orange",
+      "strawberry",
+      "banana",
+      "grapes"
+     ]
+    }
+   }
+  }
+ ]
+}

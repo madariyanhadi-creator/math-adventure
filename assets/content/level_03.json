@@ -1,0 +1,99 @@
+{
+ "level": 3,
+ "templates": [
+  {
+   "id": "L3_MISSING",
+   "topic": "sequence",
+   "kind": "missing_number",
+   "interaction": "choice",
+   "instruction": "Angka berapa yang hilang?",
+   "hint": "Lihat angka sebelum dan sesudahnya.",
+   "params": {
+    "easy": {
+     "length": 4,
+     "startMin": 1,
+     "startMax": 2,
+     "max": 5,
+     "options": 3
+    },
+    "medium": {
+     "length": 4,
+     "startMin": 1,
+     "startMax": 7,
+     "max": 10,
+     "options": 3
+    },
+    "advanced": {
+     "length": 5,
+     "startMin": 1,
+     "startMax": 6,
+     "max": 10,
+     "holeMin": 0,
+     "holeMax": 4,
+     "options": 4
+    }
+   }
+  },
+  {
+   "id": "L3_NEIGHBOR",
+   "topic": "sequence",
+   "kind": "neighbor_number",
+   "interaction": "choice",
+   "instruction": "Angka berapa {mode} {n}?",
+   "hint": "Hitung maju atau mundur satu dari angka {n}.",
+   "params": {
+    "easy": {
+     "min": 1,
+     "max": 4,
+     "modes": [
+      "after"
+     ],
+     "options": 3
+    },
+    "medium": {
+     "min": 1,
+     "max": 9,
+     "modes": [
+      "after",
+      "before"
+     ],
+     "options": 3
+    },
+    "advanced": {
+     "min": 1,
+     "max": 10,
+     "modes": [
+      "after",
+      "before"
+     ],
+     "options": 4
+    }
+   }
+  },
+  {
+   "id": "L3_ORDER",
+   "topic": "sequence",
+   "kind": "order_numbers",
+   "interaction": "order",
+   "instruction": "Ketuk angka dari yang paling kecil.",
+   "hint": "Cari angka paling kecil dulu, lalu yang berikutnya.",
+   "params": {
+    "easy": {
+     "count": 3,
+     "min": 1,
+     "max": 5
+    },
+    "medium": {
+     "count": 4,
+     "min": 1,
+     "max": 8
+    },
+    "advanced": {
+     "count": 5,
+     "min": 1,
+     "max": 10
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+{
+ "level": 1,
+ "templates": [
+  {
+   "id": "L1_COUNT",
+   "topic": "number_recognition",
+   "kind": "count_choice",
+   "interaction": "choice",
+   "instruction": "Berapa jumlah {obj}?",
+   "hint": "Ayo hitung bersama, satu per satu.",
+   "params": {
+    "easy": {
+     "min": 1,
+     "max": 3,
+     "options": 3,
+     "objects": [
+      "flower",
+      "apple"
+     ]
+    },
+    "medium": {
+     "min": 1,
+     "max": 5,
+     "options": 3,
+     "objects": [
+      "flower",
+      "apple",
+      "mushroom"
+     ]
+    },
+    "advanced": {
+     "min": 1,
+     "max": 5,
+     "options": 4,
+     "scattered": true,
+     "objects": [
+      "flower",
+      "apple",
+      "mushroom",
+      "strawberry"
+     ]
+    }
+   }
+  },
+  {
+   "id": "L1_FIND_GROUP",
+   "topic": "number_recognition",
+   "kind": "numeral_to_group",
+   "interaction": "choice",
+   "instruction": "Mana yang jumlahnya {n}?",
+   "hint": "Hitung benda di setiap kotak, lalu cari yang sama dengan angka {n}.",
+   "params": {
+    "easy": {
+     "min": 1,
+     "max": 3,
+     "options": 2,
+     "objects": [
+      "flower",
+      "apple"
+     ]
+    },
+    "medium": {
+     "min": 1,
+     "max": 5,
+     "options": 3,
+     "objects": [
+      "flower",
+      "apple"
+     ]
+    },
+    "advanced": {
+     "min": 2,
+     "max": 5,
+     "options": 3,
+     "objects": [
+      "flower",
+      "mushroom",
+      "orange"
+     ]
+    }
+   }
+  },
+  {
+   "id": "L1_MATCH",
+   "topic": "number_recognition",
+   "kind": "match_numbers",
+   "interaction": "match",
+   "instruction": "Cocokkan angka dengan kelompok bendanya.",
+   "hint": "Ketuk satu angka, lalu ketuk kelompok yang jumlahnya sama.",
+   "params": {
+    "easy": {
+     "min": 1,
+     "max": 3,
+     "pairs": 2,
+     "objects": [
+      "flower"
+     ]
+    },
+    "medium": {
+     "min": 1,
+     "max": 5,
+     "pairs": 3,
+     "objects": [
+      "flower",
+      "apple"
+     ]
+    },
+    "advanced": {
+     "min": 1,
+     "max": 5,
+     "pairs": 3,
+     "objects": [
+      "mushroom",
+      "apple",
+      "orange"
+     ]
+    }
+   }
+  }
+ ]
+}
